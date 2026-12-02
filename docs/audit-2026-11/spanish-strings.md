@@ -1,6 +1,6 @@
 # Spanish strings for native review
 
-756 string pairs. Edit the Spanish in the file named in each heading's copy source: `data/home/core.ts`, `data/home/sections-a.ts`, `sections-b.ts`, `sections-c.ts`, `data/faq.ts`, `data/services.es.ts`, `components/AogBar.tsx`, `components/RootShell.tsx`, `app/(es)/layout.tsx`.
+729 string pairs. Edit the Spanish in the file named in each heading's copy source: `data/home/core.ts`, `data/home/sections-a.ts`, `sections-b.ts`, `sections-c.ts`, `data/faq.ts`, `data/services.es.ts`, `components/AogBar.tsx`, `components/RootShell.tsx`, `app/(es)/layout.tsx`.
 
 Terms kept in English on purpose: DER, PMA, AOG, MRO, RFQ, CNC, NDT, CFRP, SRM, CMM, LRU, TIG, APU, FAA Part 145, EASA, UK CAA, AWS D17.1, 8110‑3, 8130‑3, aircraft and material designations.
 
@@ -141,6 +141,9 @@ Terms kept in English on purpose: DER, PMA, AOG, MRO, RFQ, CNC, NDT, CFRP, SRM, 
 | `approvals[1][0]` | EASA & UK CAA | EASA y UK CAA |
 | `approvals[2][0]` | Since 1998 | Desde 1998 |
 | `approvals[2][1]` | Miramar, Florida · 75,000 sq ft | Miramar, Florida · 75,000 pies² |
+| `approvalsEyebrow` | Approvals | Aprobaciones |
+| `approvalsTitle` | Released under FAA, EASA and UK CAA approvals. | Trabajo liberado bajo aprobaciones FAA, EASA y UK CAA. |
+| `approvalsLink` | View the certificates | Ver los certificados |
 | `faq` | Common questions | Preguntas frecuentes |
 | `relatedEyebrow` | Related services | Servicios relacionados |
 | `relatedTitle` | More from the same floor. | Más del mismo taller. |
@@ -377,41 +380,6 @@ Terms kept in English on purpose: DER, PMA, AOG, MRO, RFQ, CNC, NDT, CFRP, SRM, 
 | `eyebrow` | FAQ | Preguntas frecuentes |
 | `title` | Things procurement teams ask before the first call. | Lo que los equipos de compras preguntan antes de la primera llamada. |
 | `description` | Short answers to the questions that come up most often. For anything not covered, reach out to repairs@flgtechnics.com or call the AOG line. | Respuestas breves a las preguntas que surgen con más frecuencia. Para cualquier tema no cubierto, escriba a repairs@flgtechnics.com o llame a la línea AOG. |
-
-### Home: globeCopy
-
-| Key | English | Spanish |
-| --- | --- | --- |
-| `logoAlt` | FLG Technics — One MRO | FLG Technics: One MRO |
-| `titleAccent` | Excellence | Excelencia |
-| `titleRest` |  in everything we do |  en todo lo que hacemos |
-| `subtitle` | Global expertise. Proven processes. Uncompromising quality. | Experiencia global. Procesos probados. Calidad sin concesiones. |
-| `capabilities[0].title` | Precision in every repair | Precisión en cada reparación |
-| `capabilities[0].body` | Exacting standards and meticulous attention to every detail. | Estándares exigentes y atención meticulosa a cada detalle. |
-| `capabilities[1].title` | Where reliability takes off | Donde despega la confiabilidad |
-| `capabilities[1].body` | Proven processes that keep your operation moving forward. | Procesos probados que mantienen su operación en movimiento. |
-| `capabilities[2].title` | Excellence engineered | Excelencia por diseño |
-| `capabilities[2].body` | Built-in quality from the first inspection to final release. | Calidad incorporada desde la primera inspección hasta la liberación final. |
-| `capabilities[3].title` | Confidence in every flight | Confianza en cada vuelo |
-| `capabilities[3].body` | Reliable repairs that meet or exceed OEM standards. | Reparaciones confiables que cumplen o superan los estándares del OEM. |
-| `capabilities[4].title` | Mastery in composites | Dominio en compuestos |
-| `capabilities[4].body` | Advanced composite repairs with confidence. | Reparaciones avanzadas de compuestos, con confianza. |
-| `capabilities[5].title` | Flight ready solutions | Soluciones listas para volar |
-| `capabilities[5].body` | Delivering parts that are ready when you are. | Entregamos piezas que están listas cuando usted lo está. |
-| `capabilities[6].title` | Your trusted MRO partner | Su socio MRO de confianza |
-| `capabilities[6].body` | A partner you can count on, every step of the way. | Un socio con el que puede contar, en cada paso del camino. |
-| `capabilities[7].title` | Advanced MRO expertise | Experiencia avanzada en MRO |
-| `capabilities[7].body` | Decades of experience across a wide range of components. | Décadas de experiencia en una amplia gama de componentes. |
-| `capabilities[8].title` | Flight critical expertise | Experiencia en componentes críticos para el vuelo |
-| `capabilities[8].body` | Trusted expertise for your most critical components. | Experiencia de confianza para sus componentes más críticos. |
-| `capabilities[9].title` | Excellence in structures | Excelencia en estructuras |
-| `capabilities[9].body` | Structural repairs you can depend on. | Reparaciones estructurales en las que puede confiar. |
-| `capabilities[10].title` | Safety delivered | Seguridad entregada |
-| `capabilities[10].body` | Safety is designed into everything we do. | La seguridad está diseñada en todo lo que hacemos. |
-| `capabilities[11].title` | The MRO that protects every flight | El MRO que protege cada vuelo |
-| `capabilities[11].body` | We protect your aircraft and your reputation. | Protegemos su aeronave y su reputación. |
-| `capabilities[12].title` | Composite & structural precision | Precisión en compuestos y estructuras |
-| `capabilities[12].body` | Combining advanced materials knowledge with structural precision. | Combinamos el conocimiento de materiales avanzados con la precisión estructural. |
 
 ### Home: systemsCopy
 

@@ -1,7 +1,8 @@
 import Image from "next/image";
-import { ArrowRight, BadgeCheck, Check, ChevronRight, Phone } from "lucide-react";
+import { ArrowRight, Check, ChevronRight, Phone } from "lucide-react";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import { ApprovalsCard } from "@/components/ApprovalsStrip";
 import { servicePageCopy } from "@/data/home/core";
 import type { Service } from "@/data/services";
 import { localePath, type Locale } from "@/lib/i18n";
@@ -282,17 +283,7 @@ export function ServiceView({
       {/* Approvals */}
       <section className="relative py-10">
         <div className="max-w-7xl mx-auto px-6">
-          <div className="rounded-2xl border border-accent/20 bg-gradient-to-br from-accent/10 via-ink-900/60 to-ink-900/80 p-6 md:p-8 grid grid-cols-1 md:grid-cols-3 gap-5">
-            {t.approvals.map(([title, body]) => (
-              <div key={title} className="flex items-start gap-3">
-                <BadgeCheck className="w-5 h-5 text-accent shrink-0 mt-0.5" aria-hidden />
-                <div>
-                  <div className="font-display font-semibold text-slate-100">{title}</div>
-                  <div className="text-sm text-slate-400">{body}</div>
-                </div>
-              </div>
-            ))}
-          </div>
+          <ApprovalsCard locale={locale} />
         </div>
       </section>
 
