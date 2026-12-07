@@ -9,7 +9,7 @@ import Systems from "@/components/Systems";
 import Certifications from "@/components/Certifications";
 import About from "@/components/About";
 import FAQ from "@/components/FAQ";
-import ExcellenceGlobe from "@/components/ExcellenceGlobe";
+import ApprovalsStrip from "@/components/ApprovalsStrip";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 import MotionProvider from "@/components/MotionProvider";
@@ -48,7 +48,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
         <Systems locale={locale} />
         <About locale={locale} />
         <FAQ locale={locale} />
-        <ExcellenceGlobe locale={locale} />
+        <ApprovalsStrip locale={locale} />
         <Contact locale={locale} />
         <Footer locale={locale} />
       </main>
